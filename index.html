@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arthur Geraldo - Copland OS</title>
+    <!-- Fonte retro mais legível e clássica -->
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Link para o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Tela de Boot/Carregamento -->
+<div id="boot-screen">
+    <h1 class="boot-logo">Copland OS Enterprise</h1>
+    <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+    <p class="boot-status" id="boot-status">Inicializando o sistema...</p>
+</div>
+
+<!-- Canvas para o efeito de código de fundo -->
+<canvas id="matrix-canvas"></canvas>
+
+<div class="crt">
+    <nav class="navbar">
+        <div class="logo">COPLAND_OS // System</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Seção 1: Apresentação -->
+        <section id="home" class="section">
+            <p id="main-terminal-text" class="terminal-text"></p>
+            <h1 class="title-text">Arthur Geraldo Santos Silva</h1>
+            <h2 class="subtitle-text">Computer Science Student @ UNA | Backend Developer</h2>
+            <a href="#projects" class="btn">Abrir Diretório</a>
+        </section>
+
+        <!-- Seção 2: Sobre Mim -->
+        <section id="about" class="section window">
+            <div class="window-header">System Properties</div>
+            <div class="window-content">
+                <p>> Estudante de Ciência da Computação na UNA (Contagem).</p>
+                <p>> Foco em Desenvolvimento Backend, Python e Programação Orientada a Objetos (OOP).</p>
+                <p>> Entusiasta de Arch Linux, apaixonado por construir projetos práticos.</p>
+                <p>> Perfil: Aprendizado rápido, organizado e em constante evolução.</p>
+            </div>
+        </section>
+
+        <!-- Seção 3: Projetos (Painéis Clicáveis) -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Diretório de Projetos</h2>
+            <div class="grid-container">
+
+                <!-- Painel de Projeto 1 -->
+                <a href="https://github.com/ArthurGeraldo/gqs-algoritmo-02-py" target="_blank" class="project-panel">
+                    <div class="panel-header">conversor_moedas.exe</div>
+                    <div class="panel-info">
+                        <h3>Conversor de Moedas CLI</h3>
+                        <p>Conversor em tempo real via terminal que consome uma API pública para cotações atuais.</p>
+                        <span class="tech-stack">[Python] [Requests] [API]</span>
+                    </div>
+                </a>
+
+                <!-- Painel de Projeto 2 -->
+                <a href="https://github.com/ArthurGeraldo/auto-file-sorter" target="_blank" class="project-panel">
+                    <div class="panel-header">auto_sorter.sh</div>
+                    <div class="panel-info">
+                        <h3>Auto File Sorter</h3>
+                        <p>Script de automação desenvolvido para organizar e ordenar arquivos de forma inteligente.</p>
+                        <span class="tech-stack">[Python] [Automação]</span>
+                    </div>
+                </a>
+
+                <!-- Painel de Projeto 3 -->
+                <a href="https://github.com/ArthurGeraldo/lite-synth" target="_blank" class="project-panel">
+                    <div class="panel-header">lite_synth.dat</div>
+                    <div class="panel-info">
+                        <h3>Lite Synth</h3>
+                        <p>Aplicação leve focada em síntese/manipulação.</p>
+                        <span class="tech-stack">[Python]</span>
+                    </div>
+                </a>
+
+                <!-- Painel de Projeto 4 -->
+                <a href="https://github.com/ArthurGeraldo/Python-To-Do-List" target="_blank" class="project-panel">
+                    <div class="panel-header">todo_list.exe</div>
+                    <div class="panel-info">
+                        <h3>Python To-Do List</h3>
+                        <p>Aplicativo gerenciador de tarefas para organizar rotinas e pendências.</p>
+                        <span class="tech-stack">[Python] [Backend]</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Seção 4: Contato -->
+        <section id="contact" class="section window">
+            <div class="window-header">Network Connections</div>
+            <div class="window-content" style="text-align: center;">
+                <p style="margin-bottom: 20px;">Estabelecendo protocolo de contato...</p>
+                <div>
+                    <a href="mailto:arthurgeraldo718@gmail.com" class="btn">E-mail</a>
+                    <a href="https://linkedin.com/in/arthurgeraldo" target="_blank" class="btn">LinkedIn</a>
+                    <a href="https://github.com/arthurgeraldo" target="_blank" class="btn">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copland OS © 2026 Arthur Geraldo. Todos os direitos reservados.</p>
+    </footer>
+</div>
+
+<!-- Link para o arquivo JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
